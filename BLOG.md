@@ -1,6 +1,6 @@
 El código html  
 ```html
-	<!--contenido blog start-->
+		<!--contenido blog start-->
 	<div class="container padded">
 		<div class="row">
 			<div class="col-sm-8 blog">
@@ -64,6 +64,28 @@ El código html
 						
 						<input type="text" class="form-control input-lg" placeholder="Donación">
 						<span class="input-group-addon"><span class="glyphicon glyphicon-euro"></span></span>
+					</div>
+				</section>
+				<section>
+					<div class="list-group">
+						<a href="#" class="list-group-item active"><span class="badge">44</span>Todos</a>
+						<a href="#" class="list-group-item"><span class="badge">44</span>Velocidad</a>
+						<a href="#" class="list-group-item"><span class="badge">44</span>Ecológico</a>
+						<a href="#" class="list-group-item"><span class="badge">44</span>Escena</a>
+						<a href="#" class="list-group-item"><span class="badge">44</span>Seguridad</a>
+						<a href="#" class="list-group-item"><span class="badge">44</span>Novedades</a>
+					</div>
+				</section>
+				<section>
+					<h3 class="tpad">Últimos tweets</h3>
+					<div class="media tpad">
+						<a href="#" class="media-object" alt="">
+							<img src="./assets/img/user.jpg" class="media-object" alt="">
+						</a>
+						<div class="media-body">
+							<h4 class="media-heading">@antonio</h4>
+							<p class="bpad">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quis sint sequi, eum voluptate perferendis, consequuntur voluptatem omnis pariatur aut odit adipisci repudiandae! Reiciendis delectus, similique fugiat, voluptates incidunt ipsum. Delectus?</p>
+						</div>
 					</div>
 				</section>
 			</div>
